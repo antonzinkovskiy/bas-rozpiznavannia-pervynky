@@ -35,7 +35,7 @@
 ## Установка
 
 1. Зробіть резервну копію бази.
-2. Завантажте `РозпізнаванняДокументів.cfe` з [Releases](https://github.com/antonzinkovskiy/bas-rozpiznavannia-pervynky/releases).
+2. Завантажте `RozpiznavanniaDokumentiv.cfe` з [Releases](https://github.com/antonzinkovskiy/bas-rozpiznavannia-pervynky/releases).
 3. Конфігуратор → Конфігурація → Розширення конфігурації → «Додати з файлу» → виберіть `.cfe`.
 4. У списку розширень зніміть «Безпечний режим» і «Захист від небезпечних дій» (інакше розширення не прочитає файли з папки).
 5. F7 → «Прийняти».

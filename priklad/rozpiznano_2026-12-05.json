@@ -1,0 +1,115 @@
+{
+  "format_version": "1.0",
+  "processed_at": "2026-12-05T18:50:00+02:00",
+  "source_files": [
+    {
+      "file": "skan_pryklad.pdf",
+      "pages_total": 3,
+      "documents": [
+        {
+          "doc_type": "nakladna",
+          "pages": [
+            1
+          ],
+          "number": "1127-3",
+          "date": "2026-11-27",
+          "supplier_name": "ТОВ \"ПОСТАЧАЛЬНИК-1\"",
+          "supplier_edrpou": "11111111",
+          "supplier_ipn": "111111111111",
+          "basis_type": "rakhunok",
+          "basis_number": "432",
+          "basis_date": "2026-11-26",
+          "prices_include_vat": false,
+          "vat_rate": 20,
+          "total": 8262.0,
+          "vat_total": 1377.0,
+          "lines": [
+            {
+              "name": "Тканина брезент ОПЗ (кол.116)",
+              "article": "3677",
+              "uktzed": "",
+              "unit": "м",
+              "qty": 25.5,
+              "price": 270.0,
+              "sum": 6885.0,
+              "vat_sum": 1377.0
+            }
+          ],
+          "confidence": 0.97,
+          "warnings": []
+        },
+        {
+          "doc_type": "nakladna",
+          "pages": [
+            2
+          ],
+          "number": "000043139",
+          "date": "2026-11-24",
+          "supplier_name": "ФОП Іваненко І.І.",
+          "supplier_edrpou": "",
+          "supplier_ipn": "1234567890",
+          "basis_type": "zamovlennia",
+          "basis_number": "43001",
+          "basis_date": "2026-11-13",
+          "prices_include_vat": null,
+          "vat_rate": null,
+          "total": null,
+          "vat_total": null,
+          "lines": [
+            {
+              "name": "Sandbank Cream Matt Rect 59,8x59,8",
+              "article": "",
+              "uktzed": "",
+              "unit": "кв. м",
+              "qty": 27.82,
+              "price": null,
+              "sum": null,
+              "vat_sum": null
+            }
+          ],
+          "confidence": 0.6,
+          "warnings": [
+            "У накладній немає цін і сум — заповнити вручну з рахунку або оплати",
+            "Постачальник — фізособа-підприємець: є лише ІПН (РНОКПП), ЄДРПОУ відсутній; ПДВ, імовірно, немає",
+            "Покупець у документі не ГТЗ Україна, а фізособа — перевірити, чи це наша поставка",
+            "Номер замовлення 43001 від 13.11.26 — замовлення постачальника, не наш рахунок"
+          ]
+        },
+        {
+          "doc_type": "nakladna",
+          "pages": [
+            3
+          ],
+          "number": "22880",
+          "date": "2026-11-25",
+          "supplier_name": "ТОВ \"ПОСТАЧАЛЬНИК-2\"",
+          "supplier_edrpou": "22222222",
+          "supplier_ipn": "222222222222",
+          "basis_type": "zamovlennia",
+          "basis_number": "32333",
+          "basis_date": "2026-11-13",
+          "prices_include_vat": false,
+          "vat_rate": 20,
+          "total": 432.0,
+          "vat_total": 72.0,
+          "lines": [
+            {
+              "name": "Канат DIN 3055(7x7, 4 мм, ОЦ)",
+              "article": "RR2216Z",
+              "uktzed": "7312 10 81 00",
+              "unit": "м",
+              "qty": 36,
+              "price": 10.0,
+              "sum": 360.0,
+              "vat_sum": 72.0
+            }
+          ],
+          "confidence": 0.95,
+          "warnings": [
+            "Перша літера заголовка обрізана при скануванні — на дані не вплинуло"
+          ]
+        }
+      ]
+    }
+  ]
+}
